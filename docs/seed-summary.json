@@ -1,0 +1,44 @@
+{
+  "generatedBy": "tools/generate_seed.py",
+  "randomSeed": 20261231,
+  "passwordHash": "PBKDF2-HMAC-SHA256, 210000 iterations, per-account random salt",
+  "counts": {
+    "colleges": 4,
+    "majors": 6,
+    "classes": 12,
+    "students": 72,
+    "teachers": 13,
+    "courses": 27,
+    "terms": 3,
+    "offerings": 72,
+    "gradeRecords": 432,
+    "appeals": 4,
+    "auditLogs": 177,
+    "userAccounts": 87
+  },
+  "offeringStates": {
+    "DRAFT": 19,
+    "PUBLISHED": 47,
+    "REOPENED": 1,
+    "SUBMITTED": 5
+  },
+  "gradeStatuses": {
+    "DRAFT": 115,
+    "PUBLISHED": 287,
+    "SUBMITTED": 30
+  },
+  "examStatuses": {
+    "ABSENT": 1,
+    "DEFERRED": 1,
+    "NORMAL": 430
+  },
+  "appealStatuses": {
+    "ACCEPTED": 1,
+    "PENDING": 2,
+    "REJECTED": 1
+  },
+  "publishedGrades": 287,
+  "publishedPassed": 274,
+  "publishedPassRate": "95.47%",
+  "publishedAverage": "76.41"
+}
